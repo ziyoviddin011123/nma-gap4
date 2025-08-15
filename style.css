@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Barlow', sans-serif;
+  background-color: #FEFCF7;
+  color: #333D4B;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #F3D7B7;
+  padding: 20px 60px;
+}
+
+.navbar .logo {
+  font-weight: 700;
+  font-size: 20px;
+  color: #333D4B;
+}
+
+.navbar nav a {
+  margin-left: 30px;
+  text-decoration: none;
+  color: #333D4B;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  background-color: #F3D7B7;
+  padding: 60px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #0E8784;
+  color: #fff;
+  padding: 12px 25px;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 5px;
+}
+
+.hero-img img {
+  max-width: 400px;
+  border-radius: 8px;
+}
+
+/* Collection */
+.collection {
+  padding: 80px 60px;
+}
+
+.collection h2 {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+
+.coffee-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 50px;
+}
+
+.coffee-item img {
+  max-width: 150px;
+  margin-right: 40px;
+}
+
+.coffee-item.reverse {
+  flex-direction: row-reverse;
+}
+
+.coffee-item.reverse img {
+  margin-right: 0;
+  margin-left: 40px;
+}
+
+.coffee-item h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.coffee-item p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Footer */
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #F3D7B7;
+  padding: 20px 60px;
+}
+
+footer nav a {
+  margin-left: 30px;
+  text-decoration: none;
+  color: #333D4B;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.socials img {
+  width: 20px;
+  margin-left: 15px;
+}
+
+.box4{
+  animation-name: aylan;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+@keyframes aylan{
+    0{
+        transform: rotate (0deg);
+    }
+    100% {
+        transform:rotate(360deg);
+    }
+}
